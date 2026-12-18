@@ -1,0 +1,145 @@
+/* ============================================================
+   styles.css - how ChiFlix looks
+   ------------------------------------------------------------
+   CSS rules have two parts:
+     selector { property: value; }
+   The selector picks WHAT to style, the properties say HOW.
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #141414;
+  color: #ffffff;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Navigation bar ---------- */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 18px 48px;
+  background: linear-gradient(#000000cc, transparent);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nav-links a {
+  color: #e5e5e5;
+  text-decoration: none;
+  margin-right: 18px;
+  font-size: 15px;
+}
+
+.search {
+  margin-left: auto;
+  padding: 8px 12px;
+  border: 1px solid #555;
+  background: #000;
+  color: #fff;
+  border-radius: 4px;
+  width: 220px;
+}
+
+/* ---------- Hero banner ---------- */
+.hero {
+  height: 52vh;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 48px;
+  background: linear-gradient(135deg, #333, #111);
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 560px;
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 26px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.btn-play { background: #ffffff; color: #000000; }
+.btn-info { background: #6d6d6eb3; color: #ffffff; }
+
+/* ---------- Rows and cards ---------- */
+.row {
+  padding: 18px 48px;
+}
+
+.row h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.row-cards {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.card {
+  flex: 0 0 220px;
+  height: 124px;
+  border-radius: 6px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  cursor: pointer;
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 16px;
+  text-shadow: 0 1px 3px #000;
+}
+
+.card-meta {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.card-match {
+  color: #46d369;
+  font-weight: 700;
+}
+
+.status-note {
+  display: none; /* Hidden once the styles load correctly. */
+}
+
+/* ------------------------------------------------------------
+   TODO (Build): When you hover over a card, it should grow a
+   little and lift up, like on real streaming sites.
+   Hint: look up the CSS "transform" and "transition" properties.
+   ------------------------------------------------------------ */

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChiFlix</title>
+
+  <!-- This line connects our page to its styles (colors, layout, fonts). -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <header class="nav">
+    <div class="logo">CHIFLIX</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Shows</a>
+      <a href="#">My List</a>
+    </nav>
+    <!-- A search box. Typing in it doesn't do anything... yet. -->
+    <input id="search" class="search" type="text" placeholder="Search titles">
+  </header>
+
+  <!-- ========== HERO BANNER ==========
+       The big featured show at the top of the page.
+       app.js fills this in. -->
+  <section id="hero" class="hero">
+    <h1 id="hero-title">Loading...</h1>
+    <p id="hero-blurb"></p>
+    <div class="hero-buttons">
+      <button class="btn btn-play">Play</button>
+      <button class="btn btn-info">More Info</button>
+    </div>
+  </section>
+
+  <!-- ========== ROWS OF SHOWS ==========
+       Empty for now. app.js builds one row per genre and puts them here. -->
+  <main id="rows"></main>
+
+  <!-- If the page looks like plain black-and-white text, something is
+       stopping the styles from loading. -->
+  <p class="status-note">ChiFlix is under construction. If you can read this sentence in plain black text, the page isn't fully working yet. Is there a place you could check what errors you're seeing?</p>
+
+  <!-- These lines load our JavaScript. The browser reads them top to bottom. -->
+  <script src="js/app.js"></script>
+  <script src="js/data.js"></script>
+</body>
+</html>
